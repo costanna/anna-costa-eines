@@ -11,7 +11,8 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* La capçalera és sticky: deixa marge perquè no tapi l'element amb focus (WCAG 2.4.11) */
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 
 body {
   margin: 0;
@@ -23,10 +24,19 @@ body {
 
 img { max-width: 100%; height: auto; display: block; }
 
+/* El <picture> no ha d'alterar la maquetació: la img mana */
+.card picture, .gallery picture, .featured picture { display: contents; }
+
+/* Amb display: contents el <source> ocuparia una cel·la de la graella */
+picture source { display: none; }
+
 .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
@@ -86,8 +96,18 @@ main { margin: 0; padding: 0; }
 }
 
 .site-header__logo { margin: 0; font-weight: 800; font-size: 1.25rem; }
-.site-header__logo a { color: var(--ink); text-decoration: none; }
-.site-header__logo span { color: var(--accent); }
+.site-header__logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.site-header__nom span { color: var(--accent); }
+
+/* Logo en SVG: els nodes es pinten i s'animen des del CSS */
+.logo-flama__fora { fill: var(--accent); }
+.logo-flama__dins { fill: #f59e0b; }
 
 .site-header__toggle {
   border: 1px solid var(--line);
@@ -138,7 +158,7 @@ main { margin: 0; padding: 0; }
   .site-header__toggle { display: none; }
 }
 
-/* Hero: full viewport */
+/* Hero: full viewport amb retall en diagonal (clipping) */
 .hero {
   position: relative;
   display: grid;
@@ -146,6 +166,7 @@ main { margin: 0; padding: 0; }
   min-height: 92svh;
   color: #fff;
   overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - clamp(20px, 4vw, 56px)), 0 100%);
 
   & h1 {
     margin: 0 0 0.5rem;
@@ -168,8 +189,15 @@ main { margin: 0; padding: 0; }
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgb(0 0 0 / 75%) 0%, rgb(0 0 0 / 32%) 55%, rgb(0 0 0 / 15%) 100%);
+  background: linear-gradient(to top, rgb(0 0 0 / 82%) 0%, rgb(0 0 0 / 58%) 65%, rgb(0 0 0 / 30%) 100%);
 }
+
+/* Als bàners interiors el text ocupa més alçada relativa: vel més uniforme */
+.page-hero .hero__overlay {
+  background: linear-gradient(to top, rgb(0 0 0 / 80%) 0%, rgb(0 0 0 / 62%) 70%, rgb(0 0 0 / 45%) 100%);
+}
+
+.hero__text, .page-hero__text { text-shadow: 0 1px 3px rgb(0 0 0 / 60%); }
 
 .hero__text {
   position: relative;
@@ -188,7 +216,7 @@ main { margin: 0; padding: 0; }
 .hero__kicker a { color: #fed7aa; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0; }
 
-/* Compact full-width banner for inner pages */
+/* Compact full-width banner for inner pages, amb el mateix retall */
 .page-hero {
   position: relative;
   display: grid;
@@ -196,6 +224,7 @@ main { margin: 0; padding: 0; }
   min-height: 42svh;
   color: #fff;
   overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - clamp(14px, 3vw, 36px)), 0 100%);
 }
 
 .page-hero__bg {
@@ -260,12 +289,29 @@ main { margin: 0; padding: 0; }
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  position: relative;
 
   & img {
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
   }
+}
+
+/* Etiqueta amb retall de cinta (clipping) */
+.card__tag {
+  position: absolute;
+  top: 0.9rem;
+  left: 0;
+  z-index: 1;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.3rem 1rem 0.3rem 0.75rem;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%);
 }
 
 .card__body { padding: 1.25rem; }
@@ -299,7 +345,10 @@ main { margin: 0; padding: 0; }
   width: 100%;
   border-radius: var(--radius);
   border: 1px solid var(--line);
+  clip-path: url(#vora-ona); /* Retall amb la forma SVG del peu de pàgina */
 }
+
+.svg-defs { position: absolute; }
 
 .featured figcaption { font-size: 0.9rem; color: var(--muted); padding-top: 0.35rem; }
 
@@ -335,10 +384,7 @@ main { margin: 0; padding: 0; }
 
 .leaflet-container { font: inherit; }
 
-.map-pin {
-  font-size: 1.6rem;
-  line-height: 1;
-}
+.map-pin svg { display: block; }
 
 /* Pàgina d'enllaços */
 .links {
@@ -350,7 +396,86 @@ main { margin: 0; padding: 0; }
 
 .ticks { display: grid; gap: 0.5rem; max-width: 70ch; padding-left: 1.25rem; }
 
-.table-wrap { overflow-x: auto; }
+/* Consells de la portada amb foto retallada en forma de flama */
+.consells {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: center;
+  max-width: 64rem;
+}
+
+.flama-foto {
+  margin: 0;
+  justify-self: center;
+  text-align: center;
+
+  /* Mida fixa en CSS: per això el srcset usa descriptors de densitat (1x, 2x) */
+  & img {
+    width: 240px;
+    height: 392px;
+    object-fit: cover;
+    clip-path: url(#forma-flama); /* Forma definida al <svg class="svg-defs"> del peu */
+  }
+
+  & figcaption { font-size: 0.9rem; color: var(--muted); padding-top: 0.5rem; max-width: 240px; }
+}
+
+@media (min-width: 700px) {
+  .consells { grid-template-columns: minmax(0, 1fr) auto; }
+}
+
+
+/* Animacions web (només sense preferència de moviment reduït) */
+@keyframes heroZoom {
+  from { transform: scale(1.05); }
+  to { transform: scale(1); }
+}
+
+@keyframes puja {
+  from { opacity: 0; translate: 0 24px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes flama {
+  0%, 100% { transform: scale(1, 1) rotate(0deg); }
+  30% { transform: scale(0.92, 1.1) rotate(-4deg); }
+  60% { transform: scale(1.06, 0.94) rotate(4deg); }
+}
+
+@keyframes brasa {
+  50% { fill: #fde047; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Menys de 5 s i acaba a mida normal, igual que amb moviment reduït */
+  .hero__bg { animation: heroZoom 4.5s ease-out; }
+
+  /* Tres cicles en carregar (menys de 5 s) i continu només amb el ratolí a sobre */
+  .logo-flama {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: flama 1.2s ease-in-out 3;
+  }
+  .logo-flama__dins { animation: brasa 1.2s ease-in-out 3; }
+  .site-header__logo a:hover .logo-flama,
+  .site-header__logo a:hover .logo-flama__dins { animation-iteration-count: infinite; }
+
+  /* Només s'amaga amb JS actiu: sense JS, el contingut ha de ser visible */
+  .js .reveal { opacity: 0; }
+  .reveal.is-visible { animation: puja 0.7s ease-out forwards; }
+
+  .btn { transition: transform 0.2s ease, background-color 0.2s ease; }
+  .btn:hover { transform: translateY(-2px); }
+
+  .site-nav a { transition: background-color 0.2s ease; }
+
+  /* La flama de la portada "crema" una mica en passar-hi el ratolí */
+  .flama-foto img {
+    transform-origin: 50% 100%;
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+  .flama-foto:hover img { transform: scale(1.04, 1.07); filter: saturate(1.3) brightness(1.05); }
+}
 
 /* Footer: compacte i centrat */
 .site-footer { border-top: 1px solid var(--line); background: #1c1410; color: #e7e0d3; }
@@ -385,4 +510,5 @@ main { margin: 0; padding: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
