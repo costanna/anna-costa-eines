@@ -34,8 +34,9 @@ if (mapEl && typeof L !== 'undefined') {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
 
-  // Icona pròpia (divIcon) per evitar l'asset trencat de l'icona per defecte.
-  const pin = L.divIcon({ className: 'map-pin', html: '<span aria-hidden="true">📍</span>', iconSize: [28, 28], iconAnchor: [14, 28] });
+  // Icona pròpia en SVG (divIcon) per evitar l'asset trencat de l'icona per defecte.
+  const pinSvg = '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Z" fill="#9a3412" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" fill="#fff"/></svg>';
+  const pin = L.divIcon({ className: 'map-pin', html: pinSvg, iconSize: [28, 28], iconAnchor: [14, 26] });
 
   const llocs = [
     { nom: 'Valls — bressol de la calçotada', coords: [41.2859, 1.2501], href: '/det2' },
@@ -46,4 +47,16 @@ if (mapEl && typeof L !== 'undefined') {
   });
 }
 
-console.log(`Hola des de ${page}`);
+// Aparició progressiva de targetes i galeries (només sense reduced-motion).
+const redueixMoviment = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!redueixMoviment && 'IntersectionObserver' in window) {
+  const observador = new IntersectionObserver((entrades) => {
+    entrades.forEach((entrada) => {
+      if (entrada.isIntersecting) {
+        entrada.target.classList.add('is-visible');
+        observador.unobserve(entrada.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => observador.observe(el));
+}
