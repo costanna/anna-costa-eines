@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="GastroCAT: portal de cuina catalana amb receptes tradicionals — pa amb tomàquet, calçotada, crema catalana i escalivada. PEC 1."
+      content="GastroCAT: portal de cuina catalana amb receptes tradicionals — pa amb tomàquet, calçotada, crema catalana i escalivada. PAC 2."
     />
     <title>GastroCAT — Cuina catalana</title>
+    <link rel="icon" href="img/flama.svg" type="image/svg+xml" />
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
     <script type="module" src="index.js"></script>
@@ -16,18 +19,17 @@
     <include src="partials/header.html"></include>
     <main id="contingut">
       <section class="hero" aria-labelledby="titol">
-        <img
-          class="hero__bg"
-          src="img/hero.jpg"
-          alt="Cocció de calçots a la graella durant la Festa de la Calçotada de Valls"
-          width="1920"
-          height="1280"
-          loading="eager"
-          fetchpriority="high"
-        />
+        <picture>
+  <source media="(max-width: 699px)" type="image/avif" srcset="img/hero-mobil.jpg?as=avif&width=480 480w, img/hero-mobil.jpg?as=avif&width=720 720w" sizes="100vw" width="720" height="1280">
+  <source media="(max-width: 699px)" type="image/webp" srcset="img/hero-mobil.jpg?as=webp&width=480 480w, img/hero-mobil.jpg?as=webp&width=720 720w" sizes="100vw" width="720" height="1280">
+  <source media="(max-width: 699px)" srcset="img/hero-mobil.jpg?width=480 480w, img/hero-mobil.jpg?width=720 720w" sizes="100vw" width="720" height="1280">
+  <source type="image/avif" srcset="img/hero.jpg?as=avif&width=800 800w, img/hero.jpg?as=avif&width=1280 1280w, img/hero.jpg?as=avif&width=1920 1920w" sizes="100vw">
+  <source type="image/webp" srcset="img/hero.jpg?as=webp&width=800 800w, img/hero.jpg?as=webp&width=1280 1280w, img/hero.jpg?as=webp&width=1920 1920w" sizes="100vw">
+  <img class="hero__bg" src="img/hero.jpg?width=1280" srcset="img/hero.jpg?width=800 800w, img/hero.jpg?width=1280 1280w, img/hero.jpg?width=1920 1920w" sizes="100vw" alt="Cocció de calçots a la graella durant la Festa de la Calçotada de Valls" width="1920" height="1280" loading="eager" fetchpriority="high" decoding="async">
+</picture>
         <div class="hero__overlay" aria-hidden="true"></div>
         <div class="hero__text">
-          <p class="hero__kicker">PEC 1 · Eines HTML i CSS</p>
+          <p class="hero__kicker">PAC 2 · Eines HTML i CSS</p>
           <h1 id="titol">La cuina catalana en quatre mossegades</h1>
           <p>
             Receptes tradicionals amb fotos reals, vídeos i mapa d'origen:
@@ -44,46 +46,43 @@
         <div class="wrap">
           <h2 id="destacades">Receptes destacades</h2>
           <div class="cards">
-            <article class="card">
-              <img
-                src="img/pa-destacada.jpg"
-                alt="Llesca de pa amb tomàquet en un plat"
-                width="1280"
-                height="625"
-                loading="lazy"
-              />
+            <article class="card reveal">
+              <span class="card__tag">El clàssic</span>
+              <picture>
+  <source type="image/avif" srcset="img/pa-destacada.jpg?as=avif&width=480 480w, img/pa-destacada.jpg?as=avif&width=800 800w, img/pa-destacada.jpg?as=avif&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <source type="image/webp" srcset="img/pa-destacada.jpg?as=webp&width=480 480w, img/pa-destacada.jpg?as=webp&width=800 800w, img/pa-destacada.jpg?as=webp&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <img src="img/pa-destacada.jpg?width=800" srcset="img/pa-destacada.jpg?width=480 480w, img/pa-destacada.jpg?width=800 800w, img/pa-destacada.jpg?width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" alt="Llesca de pa amb tomàquet en un plat" width="1280" height="625" loading="lazy" decoding="async">
+</picture>
               <div class="card__body">
                 <h3>Pa amb tomàquet</h3>
                 <p>El símbol de la cuina catalana: pa de pagès, tomàquet, oli i sal.</p>
                 <a href="/det1" aria-label="Recepta completa: pa amb tomàquet">Recepta completa</a>
               </div>
             </article>
-            <article class="card">
-              <img
-                src="img/calcots-destacada.jpg"
-                alt="Calçots coent-se a la graella sobre el foc"
-                width="1280"
-                height="960"
-                loading="lazy"
-              />
+            <article class="card reveal">
+              <span class="card__tag">De festa</span>
+              <picture>
+  <source type="image/avif" srcset="img/calcots-destacada.jpg?as=avif&width=480 480w, img/calcots-destacada.jpg?as=avif&width=800 800w, img/calcots-destacada.jpg?as=avif&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <source type="image/webp" srcset="img/calcots-destacada.jpg?as=webp&width=480 480w, img/calcots-destacada.jpg?as=webp&width=800 800w, img/calcots-destacada.jpg?as=webp&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <img src="img/calcots-destacada.jpg?width=800" srcset="img/calcots-destacada.jpg?width=480 480w, img/calcots-destacada.jpg?width=800 800w, img/calcots-destacada.jpg?width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" alt="Calçots coent-se a la graella sobre el foc" width="1280" height="960" loading="lazy" decoding="async">
+</picture>
               <div class="card__body">
                 <h3>Calçotada</h3>
                 <p>El ritual del foc de Valls: calçots, salsa romesco i pitets.</p>
                 <a href="/det2" aria-label="Recepta completa: calçotada">Recepta completa</a>
               </div>
             </article>
-            <article class="card">
-              <img
-                src="img/crema.jpg"
-                alt="Cassoleta de crema catalana amb el sucre cremat"
-                width="1280"
-                height="960"
-                loading="lazy"
-              />
+            <article class="card reveal">
+              <span class="card__tag">Dolç típic</span>
+              <picture>
+  <source type="image/avif" srcset="img/crema.jpg?as=avif&width=480 480w, img/crema.jpg?as=avif&width=800 800w, img/crema.jpg?as=avif&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <source type="image/webp" srcset="img/crema.jpg?as=webp&width=480 480w, img/crema.jpg?as=webp&width=800 800w, img/crema.jpg?as=webp&width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw">
+  <img src="img/crema.jpg?width=800" srcset="img/crema.jpg?width=480 480w, img/crema.jpg?width=800 800w, img/crema.jpg?width=1280 1280w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" alt="Cassoleta de crema catalana amb el sucre cremat" width="1280" height="960" loading="lazy" decoding="async">
+</picture>
               <div class="card__body">
                 <h3>Crema catalana</h3>
                 <p>Les postres de Sant Josep: llet, ou, canyella i crosta cruixent.</p>
-                <a href="/categoria#crema" aria-label="Veure la crema catalana al llistat">Veure al llistat</a>
+                <a href="/categoria#crema" aria-label="Veure al llistat: crema catalana">Veure al llistat</a>
               </div>
             </article>
           </div>
@@ -101,11 +100,21 @@
       <section class="section" aria-labelledby="consells">
         <div class="wrap">
           <h2 id="consells">Abans de cuinar</h2>
-          <ul class="ticks">
-            <li>Tria producte de temporada i de proximitat: tomàquet madur i oli d'oliva verge extra.</li>
-            <li>La calçotada és de novembre a abril; fora de temporada, fes escalivada.</li>
-            <li>Totes les fotos són reals i les fonts estan documentades a la pàgina d'enllaços.</li>
-          </ul>
+          <div class="consells">
+            <ul class="ticks">
+              <li>Tria producte de temporada i de proximitat: tomàquet madur i oli d'oliva verge extra.</li>
+              <li>La calçotada és de novembre a abril; fora de temporada, fes escalivada.</li>
+              <li>Totes les fotos són reals i les fonts estan documentades a la pàgina d'enllaços.</li>
+            </ul>
+            <figure class="flama-foto">
+              <picture>
+  <source type="image/avif" srcset="img/escalivada-flama.jpg?as=avif&width=240 1x, img/escalivada-flama.jpg?as=avif&width=480 2x">
+  <source type="image/webp" srcset="img/escalivada-flama.jpg?as=webp&width=240 1x, img/escalivada-flama.jpg?as=webp&width=480 2x">
+  <img src="img/escalivada-flama.jpg?width=240" srcset="img/escalivada-flama.jpg?width=240 1x, img/escalivada-flama.jpg?width=480 2x" alt="Escalivada de pebrot vermell i albergínia feta a la brasa" width="240" height="392" loading="lazy" decoding="async">
+</picture>
+              <figcaption>Fora de temporada, la brasa és per a l'escalivada.</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
     </main>
