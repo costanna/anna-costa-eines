@@ -9,7 +9,7 @@ Repositori: https://github.com/costanna/anna-costa-eines
 
 La PAC 2 evoluciona el projecte de la PAC 1 amb tècniques multimèdia del
 Mòdul 3: **imatges responsive**, **clipping** i **animació web accessible**.
-Documentació d'entrega: `docs/PAC2-Documentacio.pdf`.
+La documentació d'entrega (PDF) es lliura a l'aula; la font és `docs/memoria-pac2.md`.
 
 ## Novetats PAC 2
 
@@ -68,7 +68,6 @@ npm install
 │   ├── img/ (fotos reals i retalls per a mòbil, flama.svg, favicons)
 │   └── partials/header.html + footer.html (<include>, formes <clipPath>)
 ├── docs/
-│   ├── PAC2-Documentacio.pdf (document d'entrega)
 │   ├── memoria-pac2.md (font de la documentació) + img/ (captures)
 │   └── respostes-activitats.md (respostes M1, M2 i M3)
 ├── dist/ (generat, no es versiona)
