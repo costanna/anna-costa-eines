@@ -99,14 +99,13 @@
 
           <h2>Vídeo</h2>
           <div class="video">
-            <iframe
-              src="https://www.youtube.com/embed/EsH1fSG-OAE"
-              title="Vídeo: el bressol dels castells i els calçots, Valls (Easy Catalan)"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <!-- Façana: només una miniatura i un enllaç. L'iframe de YouTube
+                 (i tot el seu JS) es crea en clicar; sense JS, obre el vídeo a YouTube. -->
+            <a class="video__facana" href="https://www.youtube.com/watch?v=EsH1fSG-OAE" data-video="EsH1fSG-OAE" data-titol="Vídeo: el bressol dels castells i els calçots, Valls (Easy Catalan)">
+              <img src="https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="video__play" aria-hidden="true"></span>
+              <span class="visually-hidden">Reprodueix el vídeo: el bressol dels castells i els calçots, Valls (Easy Catalan)</span>
+            </a>
           </div>
           <p class="video__credit">Font: <a href="https://www.youtube.com/watch?v=EsH1fSG-OAE">Easy Catalan a YouTube</a>.</p>
         </div>

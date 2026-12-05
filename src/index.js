@@ -43,6 +43,21 @@ if (mapEl) {
   }
 }
 
+// Vídeos de YouTube amb façana: l'iframe es crea només quan es vol veure el vídeo.
+document.querySelectorAll('.video__facana').forEach((enllac) => {
+  enllac.addEventListener('click', (ev) => {
+    ev.preventDefault();
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube.com/embed/${enllac.dataset.video}?autoplay=1`;
+    iframe.title = enllac.dataset.titol;
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+    enllac.replaceWith(iframe);
+    iframe.focus();
+  });
+});
+
 // Aparició progressiva de targetes i galeries (només sense reduced-motion).
 const redueixMoviment = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!redueixMoviment && 'IntersectionObserver' in window) {

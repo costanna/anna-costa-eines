@@ -100,14 +100,13 @@
 
           <h2>Vídeo</h2>
           <div class="video">
-            <iframe
-              src="https://www.youtube.com/embed/2pwY-sprtIM"
-              title="Vídeo: Pa amb tomàquet, una recepta amb ànima (Kilometre0)"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <!-- Façana: només una miniatura i un enllaç. L'iframe de YouTube
+                 (i tot el seu JS) es crea en clicar; sense JS, obre el vídeo a YouTube. -->
+            <a class="video__facana" href="https://www.youtube.com/watch?v=2pwY-sprtIM" data-video="2pwY-sprtIM" data-titol="Vídeo: Pa amb tomàquet, una recepta amb ànima (Kilometre0)">
+              <img src="https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="video__play" aria-hidden="true"></span>
+              <span class="visually-hidden">Reprodueix el vídeo: Pa amb tomàquet, una recepta amb ànima (Kilometre0)</span>
+            </a>
           </div>
           <p class="video__credit">Font: <a href="https://www.youtube.com/watch?v=2pwY-sprtIM">Kilometre0.cat a YouTube</a>.</p>
         </div>
