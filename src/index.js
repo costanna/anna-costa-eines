@@ -1,7 +1,5 @@
 // JS: sintaxi moderna transpilada per Parcel/SWC segons browserslist (inclou IE 11).
-// El mapa Leaflet és la dependència externa visible de la PAC.
-import L from 'leaflet';
-import 'leaflet/dist/leaflet.css';
+// El mapa Leaflet (dependència externa visible) viu a mapa.js i es carrega sota demanda.
 
 const page = document.body?.dataset?.page ?? 'index';
 
@@ -25,26 +23,24 @@ document.querySelectorAll('[data-nav]').forEach((link) => {
 const year = document.querySelector('#any');
 if (year) year.textContent = String(new Date().getFullYear());
 
-// Mapa d'origen dels plats (només a la portada).
+// Mapa d'origen dels plats (només a la portada): lazy loading del mòdul.
+// L'import dinàmic genera un fitxer a part que el navegador baixa de manera
+// asíncrona quan el mapa és a 300 px de la pantalla; sense IntersectionObserver
+// es carrega directament.
 const mapEl = document.querySelector('#mapa');
-if (mapEl && typeof L !== 'undefined') {
-  const map = L.map('mapa', { scrollWheelZoom: false }).setView([41.65, 1.6], 8);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(map);
-
-  // Icona pròpia en SVG (divIcon) per evitar l'asset trencat de l'icona per defecte.
-  const pinSvg = '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Z" fill="#9a3412" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" fill="#fff"/></svg>';
-  const pin = L.divIcon({ className: 'map-pin', html: pinSvg, iconSize: [28, 28], iconAnchor: [14, 26] });
-
-  const llocs = [
-    { nom: 'Valls — bressol de la calçotada', coords: [41.2859, 1.2501], href: '/det2' },
-    { nom: 'Barcelona — capital del pa amb tomàquet', coords: [41.3874, 2.1686], href: '/det1' },
-  ];
-  llocs.forEach(({ nom, coords, href }) => {
-    L.marker(coords, { icon: pin }).addTo(map).bindPopup(`<strong>${nom}</strong><br><a href="${href}">Veure la fitxa</a>`);
-  });
+if (mapEl) {
+  const carregaMapa = () => import('./mapa.js').then(({ default: iniciaMapa }) => iniciaMapa(mapEl));
+  if ('IntersectionObserver' in window) {
+    const obsMapa = new IntersectionObserver((entrades) => {
+      if (entrades.some((entrada) => entrada.isIntersecting)) {
+        obsMapa.disconnect();
+        carregaMapa();
+      }
+    }, { rootMargin: '300px 0px' });
+    obsMapa.observe(mapEl);
+  } else {
+    carregaMapa();
+  }
 }
 
 // Aparició progressiva de targetes i galeries (només sense reduced-motion).
