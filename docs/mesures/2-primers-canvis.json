@@ -1,0 +1,2484 @@
+{
+  "/": {
+    "url": "https://anna-costa-eines.netlify.app/",
+    "runs": [
+      {
+        "requests": 9,
+        "transferred": 374313,
+        "resources": 405273,
+        "finish": 4933.969000005163,
+        "dcl": 640.6999999880791,
+        "load": 4654.399999976158,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374315,
+        "resources": 405273,
+        "finish": 4683.664999960456,
+        "dcl": 606.8000000119209,
+        "load": 4512.399999976158,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374315,
+        "resources": 405273,
+        "finish": 4715.380000008736,
+        "dcl": 622.3000000119209,
+        "load": 4544.800000011921,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11395,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374314,
+        "resources": 405273,
+        "finish": 4714.512999984436,
+        "dcl": 630.3000000119209,
+        "load": 4542.100000023842,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374323,
+        "resources": 405273,
+        "finish": 4693.444999982603,
+        "dcl": 639.5999999642372,
+        "load": 4522.399999976158,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13034,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3251,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283822,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12384,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26666,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21262,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374309,
+        "resources": 405273,
+        "finish": 4670.255000004545,
+        "dcl": 611.0999999642372,
+        "load": 4515.599999964237,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 9,
+        "transferred": 374222,
+        "resources": 405273,
+        "finish": 4703.9199999999255,
+        "dcl": 605.5,
+        "load": 4534.399999976158,
+        "title": "GastroCAT — Cuina catalana",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/",
+            "type": "Document",
+            "encoded": 13033,
+            "decoded": 12680
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+            "type": "Image",
+            "encoded": 283821,
+            "decoded": 283343
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11303,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.81d84a68.avif",
+            "type": "Image",
+            "encoded": 12383,
+            "decoded": 12059
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.e1d3d5b6.avif",
+            "type": "Image",
+            "encoded": 26665,
+            "decoded": 26332
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.96b879ca.avif",
+            "type": "Image",
+            "encoded": 21261,
+            "decoded": 20928
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      }
+    ]
+  },
+  "/categoria": {
+    "url": "https://anna-costa-eines.netlify.app/categoria",
+    "runs": [
+      {
+        "requests": 10,
+        "transferred": 258091,
+        "resources": 288773,
+        "finish": 3542.1750000095926,
+        "dcl": 701.4000000357628,
+        "load": 3354.699999988079,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11148,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1882,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76709,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43369,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41185,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 258067,
+        "resources": 288773,
+        "finish": 3359.836000017822,
+        "dcl": 623.6999999880791,
+        "load": 3203.699999988079,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11149,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76710,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43370,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41186,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 257979,
+        "resources": 288773,
+        "finish": 3402.5019999826327,
+        "dcl": 601.2999999523163,
+        "load": 3231.5,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11148,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76709,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11302,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43978,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43369,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41185,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 258045,
+        "resources": 288773,
+        "finish": 3318.9240000210702,
+        "dcl": 509.5,
+        "load": 3194,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11149,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3244,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1851,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76710,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43370,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41185,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 641,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 257974,
+        "resources": 288773,
+        "finish": 3369.6249999920838,
+        "dcl": 615.6999999880791,
+        "load": 3198.2999999523163,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11149,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76710,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11297,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43370,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41186,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 258059,
+        "resources": 288773,
+        "finish": 3400.348999944981,
+        "dcl": 590,
+        "load": 3228.899999976158,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11148,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76709,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43978,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43369,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41185,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 10,
+        "transferred": 257873,
+        "resources": 288773,
+        "finish": 3102.4389999802224,
+        "dcl": 431.19999998807907,
+        "load": 2977.699999988079,
+        "title": "Receptes — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria",
+            "type": "Document",
+            "encoded": 11142,
+            "decoded": 10795
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3241,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1851,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.d40a1fd8.avif",
+            "type": "Image",
+            "encoded": 76695,
+            "decoded": 76349
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11302,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24511,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43964,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+            "type": "Image",
+            "encoded": 43355,
+            "decoded": 43027
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+            "type": "Image",
+            "encoded": 41171,
+            "decoded": 40843
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 641,
+            "decoded": 330
+          }
+        ]
+      }
+    ]
+  },
+  "/det1": {
+    "url": "https://anna-costa-eines.netlify.app/det1",
+    "runs": [
+      {
+        "requests": 11,
+        "transferred": 170576,
+        "resources": 200902,
+        "finish": 2372.955000028014,
+        "dcl": 593.1999999880791,
+        "load": 2216.699999988079,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12682,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1882,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47871,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11345,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12894,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10970,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14049,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170486,
+        "resources": 200902,
+        "finish": 2387.756999989506,
+        "dcl": 606.3999999761581,
+        "load": 2217.300000011921,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12682,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47871,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11283,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12894,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10970,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14049,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170602,
+        "resources": 200902,
+        "finish": 2456.8420000141487,
+        "dcl": 659.1000000238419,
+        "load": 2270.5,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12683,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47872,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12895,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10971,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14050,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170570,
+        "resources": 200902,
+        "finish": 2300.978999992367,
+        "dcl": 498.7000000476837,
+        "load": 2175.400000035763,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12682,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3242,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1852,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47871,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12894,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10970,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14049,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 642,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170603,
+        "resources": 200902,
+        "finish": 2400.895999977365,
+        "dcl": 601.1999999880791,
+        "load": 2228.399999976158,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12683,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47872,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24526,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12895,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10971,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14050,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170622,
+        "resources": 200902,
+        "finish": 2411.6550000035204,
+        "dcl": 629.5,
+        "load": 2240.899999976158,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12682,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1883,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47871,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12894,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10970,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14049,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 170593,
+        "resources": 200902,
+        "finish": 2410.1319999899715,
+        "dcl": 616.3000000119209,
+        "load": 2238.800000011921,
+        "title": "Pa amb tomàquet — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det1",
+            "type": "Document",
+            "encoded": 12682,
+            "decoded": 12329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3249,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.4cf23ca3.avif",
+            "type": "Image",
+            "encoded": 47871,
+            "decoded": 47529
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+            "type": "Image",
+            "encoded": 24525,
+            "decoded": 24192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-2.a879b63d.avif",
+            "type": "Image",
+            "encoded": 12894,
+            "decoded": 12570
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-3.923c9a57.avif",
+            "type": "Image",
+            "encoded": 10970,
+            "decoded": 10646
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/pa-4.9cdcc742.avif",
+            "type": "Image",
+            "encoded": 14049,
+            "decoded": 13725
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+            "type": "Image",
+            "encoded": 30454,
+            "decoded": 29980
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      }
+    ]
+  },
+  "/det2": {
+    "url": "https://anna-costa-eines.netlify.app/det2",
+    "runs": [
+      {
+        "requests": 11,
+        "transferred": 264473,
+        "resources": 294711,
+        "finish": 3529.220999975223,
+        "dcl": 722.2000000476837,
+        "load": 3360.2000000476837,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13013,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3257,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72689,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27622,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46641,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16858,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26510,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264437,
+        "resources": 294711,
+        "finish": 3465.7609999994747,
+        "dcl": 636.6000000238419,
+        "load": 3276.800000011921,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13014,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3245,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72690,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11357,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27623,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46642,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16859,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26514,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264441,
+        "resources": 294711,
+        "finish": 3590.609000006225,
+        "dcl": 769.6000000238419,
+        "load": 3465.300000011921,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13013,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3242,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1852,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72689,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43978,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27622,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46641,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16858,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26515,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 642,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264436,
+        "resources": 294711,
+        "finish": 3340.1129999547265,
+        "dcl": 499,
+        "load": 3216,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13013,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3242,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1840,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72689,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43979,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11395,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27622,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46641,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16858,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26515,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 642,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264470,
+        "resources": 294711,
+        "finish": 3431.4110000268556,
+        "dcl": 646.6999999880791,
+        "load": 3243.7999999523163,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13013,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3251,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1858,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72689,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43978,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11389,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27622,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46641,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16858,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26516,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264346,
+        "resources": 294711,
+        "finish": 3371.448000019882,
+        "dcl": 482.10000002384186,
+        "load": 3044.199999988079,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13007,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3238,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1851,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72675,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43964,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11357,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27608,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46627,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16844,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26516,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 659,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 11,
+        "transferred": 264418,
+        "resources": 294711,
+        "finish": 3357.4819999630563,
+        "dcl": 565.3000000119209,
+        "load": 3231.300000011921,
+        "title": "Calçotada — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/det2",
+            "type": "Document",
+            "encoded": 13013,
+            "decoded": 12660
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3241,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1875,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f23c02f4.avif",
+            "type": "Image",
+            "encoded": 72689,
+            "decoded": 72329
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+            "type": "Image",
+            "encoded": 43978,
+            "decoded": 43636
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11345,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+            "type": "Image",
+            "encoded": 27622,
+            "decoded": 27289
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+            "type": "Image",
+            "encoded": 46641,
+            "decoded": 46299
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/calcots-4.c0d2173b.avif",
+            "type": "Image",
+            "encoded": 16858,
+            "decoded": 16525
+          },
+          {
+            "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+            "type": "Image",
+            "encoded": 26515,
+            "decoded": 26042
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 641,
+            "decoded": 330
+          }
+        ]
+      }
+    ]
+  },
+  "/links": {
+    "url": "https://anna-costa-eines.netlify.app/links",
+    "runs": [
+      {
+        "requests": 6,
+        "transferred": 111274,
+        "resources": 143399,
+        "finish": 1899.6829999960028,
+        "dcl": 712.5999999642372,
+        "load": 1729.3999999761581,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10546,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83646,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11325,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 656,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111306,
+        "resources": 143399,
+        "finish": 1659.3119999743067,
+        "dcl": 514,
+        "load": 1535.300000011921,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10546,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3242,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1840,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83646,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 642,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111349,
+        "resources": 143399,
+        "finish": 1897.5020000361837,
+        "dcl": 629.7999999523163,
+        "load": 1726.7999999523163,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10545,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1853,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83645,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11403,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111277,
+        "resources": 143399,
+        "finish": 1662.9390000016429,
+        "dcl": 497.39999997615814,
+        "load": 1539.300000011921,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10545,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3238,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1851,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83645,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11357,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 641,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111338,
+        "resources": 143399,
+        "finish": 1682.1379999746569,
+        "dcl": 513.8000000119209,
+        "load": 1556.699999988079,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10545,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3241,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1876,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83645,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 641,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111255,
+        "resources": 143399,
+        "finish": 1801.895999989938,
+        "dcl": 611.1999999880791,
+        "load": 1628.800000011921,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10545,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1878,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83645,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11284,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      },
+      {
+        "requests": 6,
+        "transferred": 111366,
+        "resources": 143399,
+        "finish": 1782.3190000490285,
+        "dcl": 633,
+        "load": 1624.7999999523163,
+        "title": "Enllaços — GastroCAT",
+        "detail": [
+          {
+            "url": "https://anna-costa-eines.netlify.app/links",
+            "type": "Document",
+            "encoded": 10545,
+            "decoded": 10192
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+            "type": "Stylesheet",
+            "encoded": 3248,
+            "decoded": 10014
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/categoria.8881a26e.js",
+            "type": "Script",
+            "encoded": 1883,
+            "decoded": 3215
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/crema.3aac706e.avif",
+            "type": "Image",
+            "encoded": 83645,
+            "decoded": 83276
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+            "type": "Script",
+            "encoded": 11390,
+            "decoded": 36372
+          },
+          {
+            "url": "https://anna-costa-eines.netlify.app/flama.7a738f60.svg",
+            "type": "Other",
+            "encoded": 655,
+            "decoded": 330
+          }
+        ]
+      }
+    ]
+  },
+  "resum": {
+    "/": {
+      "titol": "GastroCAT — Cuina catalana",
+      "url": "https://anna-costa-eines.netlify.app/",
+      "load": 4531.859999990464,
+      "finish": 4702.184599987231,
+      "dcl": 622.0199999928475,
+      "recursos": 405273,
+      "transferit": 374313.2,
+      "peticions": 9,
+      "loads": [
+        4654,
+        4512,
+        4545,
+        4542,
+        4522,
+        4516,
+        4534
+      ]
+    },
+    "/categoria": {
+      "titol": "Receptes — GastroCAT",
+      "url": "https://anna-costa-eines.netlify.app/categoria",
+      "load": 3211.2799999833105,
+      "finish": 3370.247199991718,
+      "dcl": 588.0399999856949,
+      "recursos": 288773,
+      "transferit": 258024.8,
+      "peticions": 10,
+      "loads": [
+        3355,
+        3204,
+        3232,
+        3194,
+        3198,
+        3229,
+        2978
+      ]
+    },
+    "/det1": {
+      "titol": "Pa amb tomàquet — GastroCAT",
+      "url": "https://anna-costa-eines.netlify.app/det1",
+      "load": 2228.4199999928474,
+      "finish": 2396.6789999976754,
+      "dcl": 609.3199999928474,
+      "recursos": 200902,
+      "transferit": 170588.8,
+      "peticions": 11,
+      "loads": [
+        2217,
+        2217,
+        2271,
+        2175,
+        2228,
+        2241,
+        2239
+      ]
+    },
+    "/det2": {
+      "titol": "Calçotada — GastroCAT",
+      "url": "https://anna-costa-eines.netlify.app/det2",
+      "load": 3265.6200000047684,
+      "finish": 3431.0645999968983,
+      "dcl": 613.9600000143051,
+      "recursos": 294711,
+      "transferit": 264440.4,
+      "peticions": 11,
+      "loads": [
+        3360,
+        3277,
+        3465,
+        3216,
+        3244,
+        3044,
+        3231
+      ]
+    },
+    "/links": {
+      "titol": "Enllaços — GastroCAT",
+      "url": "https://anna-costa-eines.netlify.app/links",
+      "load": 1615.2799999833107,
+      "finish": 1765.35880001029,
+      "dcl": 580.3599999904633,
+      "recursos": 143399,
+      "transferit": 111308.8,
+      "peticions": 6,
+      "loads": [
+        1729,
+        1535,
+        1727,
+        1539,
+        1557,
+        1629,
+        1625
+      ]
+    }
+  },
+  "data": "2026-12-05T08:23:39.885Z"
+}
