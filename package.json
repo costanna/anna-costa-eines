@@ -8,7 +8,8 @@
     "clean": "rimraf dist .parcel-cache",
     "start": "npm-run-all clean parcel:dev",
     "build": "npm-run-all clean parcel:build",
-    "mesura": "node docs/mesures/mesura-3g.mjs"
+    "mesura": "node docs/mesures/mesura-3g.mjs",
+    "psi": "node docs/mesures/psi.mjs"
   },
   "keywords": [],
   "author": "",
