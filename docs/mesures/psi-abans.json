@@ -1,0 +1,951 @@
+{
+  "data": "2026-12-05T08:42:26.428Z",
+  "base": "https://anna-costa-eines.netlify.app",
+  "pagines": {
+    "/": {
+      "mobile": {
+        "puntuacio": 99,
+        "FCP": 993,
+        "LCP": 1593,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 2931.833740284922,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11289.133333333333,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 300 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 300
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3355,
+                "ms": 232
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:42:29.165Z",
+        "puntuacions": [
+          99,
+          99,
+          99
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 253.5,
+        "LCP": 522.5,
+        "TBT": 0,
+        "CLS": 0.00002143507562713713,
+        "SI": 781.0389603243074,
+        "pendents": [
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 139 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 100,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/hero.684505a9.avif",
+                "bytes": 142399,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11345.658333333333,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 110 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 100
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3355,
+                "ms": 122
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:42:40.965Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/categoria": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 849.5,
+        "LCP": 1283.5,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 2695.092647973536,
+        "pendents": [
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 220 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 200
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3327,
+                "ms": 234
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11310.95,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:42:52.447Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 222,
+        "LCP": 370,
+        "TBT": 0,
+        "CLS": 0.00016423529875248574,
+        "SI": 462.64790602388007,
+        "pendents": [
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 50,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11345.658333333333,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 40 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 50
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3328,
+                "ms": 50
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 80 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 50,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/calcots-destacada.f1b101af.avif",
+                "bytes": 23602,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/crema.287cdc90.avif",
+                "bytes": 23272,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/escalivada.0f9eaef5.avif",
+                "bytes": 22091,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/pa-destacada.af515f89.avif",
+                "bytes": 13085,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:43:04.353Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/det1": {
+      "mobile": {
+        "puntuacio": 98,
+        "FCP": 1016.5608919669672,
+        "LCP": 1382.6614494463217,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 4188.4178076213575,
+        "pendents": [
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 8 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 8279,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 300 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 300
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3355,
+                "ms": 233
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 34 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 150,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 22934.25,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11416.066666666668,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "speed-index",
+            "titol": "Speed Index",
+            "valor": "4,2 s",
+            "score": 0.78,
+            "estalvi": null,
+            "recursos": []
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:43:27.270Z",
+        "puntuacions": [
+          98,
+          98,
+          98
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 295.6950590301998,
+        "LCP": 406.39011806039963,
+        "TBT": 0,
+        "CLS": 0.0008875813252691387,
+        "SI": 414.82323148355,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 110 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 100
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3328,
+                "ms": 121
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 8 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 8340,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 34 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 50,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 22934.25,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11417.058333333334,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:43:40.463Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/det2": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 845.6959732102523,
+        "LCP": 1665.6385907623817,
+        "TBT": 0,
+        "CLS": 0.002787361000544036,
+        "SI": 1120.8347373287347,
+        "pendents": [
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 47 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/calcots-3.c55f3d26.avif",
+                "bytes": 27437,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/calcots-destacada-mobil.3856ade6.avif",
+                "bytes": 16148,
+                "ms": null
+              },
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 4341,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 31 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 19980.75,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11416.066666666668,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 220 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 200
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3355,
+                "ms": 233
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:44:13.193Z",
+        "puntuacions": [
+          99,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 302.6174501172442,
+        "LCP": 449.107383606903,
+        "TBT": 0,
+        "CLS": 0.0008875813252691387,
+        "SI": 456.18865880600003,
+        "pendents": [
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 31 KiB",
+            "score": 0,
+            "estalvi": {
+              "LCP": 50,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 19980.75,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11417.058333333334,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 63 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/calcots-3.91a9d168.avif",
+                "bytes": 39840,
+                "ms": null
+              },
+              {
+                "url": "https://anna-costa-eines.netlify.app/calcots-festa.83e54899.avif",
+                "bytes": 20066,
+                "ms": null
+              },
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 4402,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 110 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 100
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3363,
+                "ms": 123
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:44:22.940Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/links": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 759,
+        "LCP": 1051,
+        "TBT": 0,
+        "CLS": 0.002787361000544036,
+        "SI": 866.602033976555,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11310.95,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "Estalvi estimat de 180 ms",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 200
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3328,
+                "ms": 192
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:44:34.690Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 206,
+        "LCP": 321,
+        "TBT": 0,
+        "CLS": 0.0009199070802198443,
+        "SI": 416.1822443463407,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 11 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/.netlify/scripts/hud?variant=public",
+                "bytes": 11310.95,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "render-blocking-insight",
+            "titol": "Sol·licituds de bloqueig de la renderització",
+            "valor": "",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://anna-costa-eines.netlify.app/categoria.fef052f9.css",
+                "bytes": 3361,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.6.0",
+        "fetchTime": "2026-12-05T08:44:53.795Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    }
+  }
+}
