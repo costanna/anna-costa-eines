@@ -11,7 +11,8 @@
     <link rel="icon" href="img/flama.svg" type="image/svg+xml" />
     <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <!-- CSS en línia: evita la petició que bloquejava el renderitzat (PageSpeed) -->
+    <style>@import "./styles.css";</style>
     <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
     <script type="module" src="index.js" async></script>
   </head>
