@@ -1,0 +1,599 @@
+{
+  "data": "2026-12-15T09:50:59.038Z",
+  "base": "https://pac3-final--anna-costa-eines.netlify.app",
+  "pagines": {
+    "/": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 870,
+        "LCP": 1513,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 1651.94118998301,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:51:01.933Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 295,
+        "LCP": 442,
+        "TBT": 0,
+        "CLS": 0.00002143507562713713,
+        "SI": 565.5454669971019,
+        "pendents": [
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 18 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://pac3-final--anna-costa-eines.netlify.app/hero.cc765b72.avif",
+                "bytes": 18644,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:51:14.367Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/categoria": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 853.5,
+        "LCP": 1213.5,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 1018.7623219920993,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:51:22.831Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 308,
+        "LCP": 368,
+        "TBT": 0,
+        "CLS": 0.007729550816231085,
+        "SI": 494.6383985943993,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:51:39.213Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/det1": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 776.2808739471429,
+        "LCP": 1137.6816022364287,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 934.1818812131878,
+        "pendents": [
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 8 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 8279,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 22 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 22942.5,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:51:48.861Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 222.6950613003525,
+        "LCP": 305.94094571731296,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 310.9849257588913,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 8 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 8340,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 22 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/2pwY-sprtIM/hqdefault.webp",
+                "bytes": 22942.5,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:52:06.157Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/det2": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 869.8774047440934,
+        "LCP": 1283.7548094881868,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 1134.1677959232593,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 20 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 19980.75,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 4 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 4341,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:52:15.556Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 218.69496646541205,
+        "LCP": 347.83909400839275,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 351.81224531688076,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "cache-insight",
+            "titol": "Utilitza temps de vida eficients de la memòria cau",
+            "valor": "Estalvi estimat de 20 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 19980.75,
+                "ms": null
+              }
+            ]
+          },
+          {
+            "id": "image-delivery-insight",
+            "titol": "Millora la publicació d'imatges",
+            "valor": "Estalvi estimat de 4 KiB",
+            "score": 0.5,
+            "estalvi": {
+              "LCP": 0,
+              "FCP": 0
+            },
+            "recursos": [
+              {
+                "url": "https://i.ytimg.com/vi_webp/EsH1fSG-OAE/hqdefault.webp",
+                "bytes": 4402,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:52:25.649Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    "/links": {
+      "mobile": {
+        "puntuacio": 100,
+        "FCP": 763,
+        "LCP": 1051,
+        "TBT": 0,
+        "CLS": 0,
+        "SI": 868.7111860437396,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:52:42.449Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      },
+      "desktop": {
+        "puntuacio": 100,
+        "FCP": 214,
+        "LCP": 322,
+        "TBT": 0,
+        "CLS": 0.00003232575495070559,
+        "SI": 332.08680066653085,
+        "pendents": [
+          {
+            "id": "network-dependency-tree-insight",
+            "titol": "Arbre de dependències de la xarxa",
+            "valor": "",
+            "score": 0,
+            "estalvi": {
+              "LCP": 0
+            },
+            "recursos": [
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              },
+              {
+                "url": "",
+                "bytes": null,
+                "ms": null
+              }
+            ]
+          }
+        ],
+        "lighthouse": "13.8.0",
+        "fetchTime": "2026-12-15T09:52:59.777Z",
+        "puntuacions": [
+          100,
+          100,
+          100
+        ]
+      }
+    }
+  }
+}
