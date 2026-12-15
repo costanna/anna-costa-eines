@@ -65,16 +65,25 @@ function inicia() {
   });
 
   // Aparició progressiva de targetes i galeries (només sense reduced-motion).
+  // Només s'amaguen els elements que comencen fora de la pantalla: el que ja es
+  // veu en carregar no espera el JS ni l'animació (millor FCP i Speed Index).
   const redueixMoviment = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!redueixMoviment && 'IntersectionObserver' in window) {
+    const vistos = new WeakSet();
     const observador = new IntersectionObserver((entrades) => {
       entrades.forEach((entrada) => {
-        if (entrada.isIntersecting) {
-          entrada.target.classList.add('is-visible');
-          observador.unobserve(entrada.target);
+        const el = entrada.target;
+        if (!vistos.has(el)) {
+          // Primera notificació: estat inicial de l'element.
+          vistos.add(el);
+          if (entrada.intersectionRatio > 0) observador.unobserve(el);
+          else el.classList.add('reveal--espera');
+        } else if (entrada.intersectionRatio >= 0.15) {
+          el.classList.replace('reveal--espera', 'is-visible');
+          observador.unobserve(el);
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: [0, 0.15] });
     document.querySelectorAll('.reveal').forEach((el) => observador.observe(el));
   }
 }

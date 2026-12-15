@@ -499,8 +499,9 @@ main { margin: 0; padding: 0; }
   .site-header__logo a:hover .logo-flama,
   .site-header__logo a:hover .logo-flama__dins { animation-iteration-count: infinite; }
 
-  /* Només s'amaga amb JS actiu: sense JS, el contingut ha de ser visible */
-  .js .reveal { opacity: 0; }
+  /* El JS només amaga el que comença fora de la pantalla: sense JS, o per al
+     contingut de la primera pantalla, tot és visible des del primer pintat */
+  .reveal--espera { opacity: 0; }
   .reveal.is-visible { animation: puja 0.7s ease-out forwards; }
 
   .btn { transition: transform 0.2s ease, background-color 0.2s ease; }
