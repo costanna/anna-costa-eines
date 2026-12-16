@@ -9,7 +9,8 @@
     "start": "npm-run-all clean parcel:dev",
     "build": "npm-run-all clean parcel:build",
     "mesura": "node docs/mesures/mesura-3g.mjs",
-    "psi": "node docs/mesures/psi.mjs"
+    "psi": "node docs/mesures/psi.mjs",
+    "taules": "node docs/mesures/taules.mjs"
   },
   "keywords": [],
   "author": "",
