@@ -191,3 +191,156 @@ Al build, Parcel conserva l'atribut als dos fitxers que genera: el mòdul per al
 
 ---
 
+## 3. Informe de millores (PageSpeed Insights)
+
+### 3.1 Metodologia
+
+L'anàlisi es fa amb l'API de PageSpeed Insights v5 (la mateixa que fa servir pagespeed.web.dev, Lighthouse 13.6) amb [`docs/mesures/psi.mjs`](mesures/psi.mjs) (`npm run psi`). Per a cada pàgina i format (mòbil i escriptori) es fan **3 anàlisis i es guarda la mediana**, perquè la puntuació varia d'una execució a l'altra. Per a cada anàlisi es desen la puntuació, les mètriques i totes les auditories per sota de 0,9, amb els recursos afectats (`docs/mesures/psi-abans.json` i `psi-despres.json`).
+
+### 3.2 Resultat inicial
+
+La primera anàlisi es va fer amb el lazy loading ja publicat. Les puntuacions ja eren altes (mòbil 98–100, escriptori 100), però hi havia una mètrica fora del verd i cinc recomanacions pendents a gairebé totes les pàgines:
+
+| Suggeriment de PageSpeed | Pàgines | Estalvi estimat |
+|---|---|---|
+| Speed Index (mètrica en taronja: 4,2 s; verd < 3,4 s) | `/det1` mòbil | — |
+| Sol·licituds de bloqueig de la renderització | Totes | FCP −40 a −300 ms |
+| Millora la publicació d'imatges | `/` i `/categoria` escriptori; fitxes mòbil i escriptori | 8–139 KB per pàgina |
+| Utilitza temps de vida eficients de la memòria cau | Totes | 11–34 KB |
+| Arbre de dependències de la xarxa | Totes | — |
+
+### 3.3 Millores aplicades
+
+#### 1. Sol·licituds de bloqueig de la renderització
+
+**Suggeriment.** `categoria.*.css` (3 KB comprimit) bloqueja el primer pintat: el navegador no pinta res fins que l'ha baixat. L'estalvi estimat és de 300 ms d'FCP en mòbil.
+
+**Millora.** El CSS és petit i gairebé tot és necessari per a la primera pantalla (capçalera, hero, tipografia), així que no té sentit separar-ne una part crítica. Es posa sencer en línia dins de cada HTML. Parcel resol l'`@import` i insereix el CSS ja processat (nesting aplanat, prefixos i minificació):
+
+```html
+<!-- Abans -->
+<link rel="stylesheet" href="styles.css" />
+<!-- Ara -->
+<style>@import "./styles.css";</style>
+```
+
+Cada HTML creix uns 2,5 KB comprimit (de ≈ 3,4 a 5,3–6,0 KB amb Brotli), però s'estalvia una petició sencera abans del primer pintat, amb la seva latència. En visites successives el CSS ja no es pot reaprofitar de la memòria cau, però amb 3 KB és un bon intercanvi. El resultat visual és idèntic: la comparació píxel a píxel de captures abans i després dona una diferència màxima de 3/255, que és soroll de descodificació de la imatge.
+
+#### 2. Millora la publicació d'imatges
+
+**Suggeriment.** Diverses imatges es baixaven més grans que la mida a què es mostren ("*This image file is larger than it needs to be*"):
+
+| Imatge | Context | Es mostrava a | Es baixava |
+|---|---|---|---|
+| `hero` | Portada, escriptori | 1335 × 890 | 1920 px (283 KB) |
+| Llistat (4 imatges) | `/categoria`, escriptori | 542 × 407 | 800 px |
+| Galeria | Fitxes, escriptori | 229 × 172 | 480 px |
+| Galeria | Fitxes, mòbil (DPR 1,75) | 662 px de dispositiu | 800 px |
+| Destacada mòbil | `/det2`, mòbil | 662 px de dispositiu | 840 px |
+
+**Millora.** Els `srcset` es completen amb amplades que encaixen amb la mida real de cada context. Les variants les genera Parcel amb sharp en els tres formats:
+
+```html
+<!-- Galeria: 240w per a escriptori (230 px CSS) i 720w per a mòbil -->
+<source type="image/avif" sizes="(min-width: 700px) 230px, 100vw"
+  srcset="img/calcots-3.jpg?as=avif&width=240 240w, img/calcots-3.jpg?as=avif&width=480 480w,
+          img/calcots-3.jpg?as=avif&width=720 720w, img/calcots-3.jpg?as=avif&width=1280 1280w">
+```
+
+| Canvi | Variant abans → ara (AVIF) | Estalvi |
+|---|---|---:|
+| Hero: + 1440w | 1920w 276 KB → 1440w 157 KB | −43 % |
+| Llistat: + 640w | 800w 23–41 KB → 640w 17–30 KB | −24 a −27 % |
+| Galeria escriptori: + 240w | 480w 26–31 KB → 240w 8–9 KB | −69 a −72 % |
+| Galeria mòbil: 800w → 720w | 66 KB → 58 KB (`calcots-3`) | −12 % |
+| Destacada mòbil: 840w → 720w | 41 KB → 35 KB | −15 % |
+
+Amb Chrome s'ha comprovat (`currentSrc`) que cada context tria la variant nova. Per als monitors amb DPR 2 es mantenen les variants grans.
+
+La miniatura de la façana de YouTube també surt amb un estalvi de 4–8 KB per compressió. És un fitxer de `i.ytimg.com`: no se'n pot canviar la compressió i s'ha mantingut perquè és la imatge oficial del vídeo.
+
+#### 3. Speed Index en mòbil a `/det1` (4,2 s)
+
+**Diagnòstic.** Al detall de l'anàlisi, la tira de fotogrames mostra la pantalla en blanc fins als ≈ 2,4 s, tot i que tots els recursos ja eren a punt als 0,7 s (`load`). El desglossament de l'LCP indica 1,8 s de *element render delay*. A més, la imatge destacada de la fitxa, que en mòbil és a la primera pantalla, tenia la classe `.reveal`: el CSS la deixava amb `opacity: 0` fins que el JS s'executava i l'animava durant 0,7 s. El Speed Index mesura la rapidesa amb què es completa visualment la pantalla, així que contingut visible que espera el JS i una animació l'empitjoren.
+
+**Millora.**
+- El CSS en línia (millora 1) elimina l'espera del full d'estils abans del primer pintat.
+- L'aparició progressiva ja no amaga res amb CSS. És el JS qui afegeix la classe `reveal--espera` als elements que, en la primera notificació de l'`IntersectionObserver`, són fora de la pantalla, i els anima quan hi entren. El que es veu en carregar es pinta de seguida, sense dependre del JS ni de l'animació:
+
+```js
+const observador = new IntersectionObserver((entrades) => {
+  entrades.forEach((entrada) => {
+    const el = entrada.target;
+    if (!vistos.has(el)) {                    // estat inicial
+      vistos.add(el);
+      if (entrada.intersectionRatio > 0) observador.unobserve(el);   // ja es veu: no s'amaga
+      else el.classList.add('reveal--espera');                       // fora de pantalla
+    } else if (entrada.intersectionRatio >= 0.15) {
+      el.classList.replace('reveal--espera', 'is-visible');          // entra: s'anima
+      observador.unobserve(el);
+    }
+  });
+}, { threshold: [0, 0.15] });
+```
+
+```css
+@media (prefers-reduced-motion: no-preference) {
+  .reveal--espera { opacity: 0; }
+  .reveal.is-visible { animation: puja 0.7s ease-out forwards; }
+}
+```
+
+També millora la robustesa: sense JS o amb `prefers-reduced-motion`, no s'amaga mai res.
+
+#### 4. Utilitza temps de vida eficients de la memòria cau
+
+**Suggeriment.** PageSpeed assenyalava dos recursos de tercers:
+- `/.netlify/scripts/hud` (11 KB): el script de la insígnia "Powered by Netlify", que Netlify injecta als projectes del pla gratuït creats des de l'agost de 2026. A més, la insígnia apareix a la pantalla (a la tira de fotogrames de PageSpeed es veu a sobre del contingut).
+- La miniatura de `i.ytimg.com`.
+
+**Millora.**
+- **Insígnia de Netlify:** s'ha desactivat a *Project configuration → General → Powered by Netlify badge*. No depèn del codi, sinó de la configuració del projecte.
+- **Miniatura de YouTube:** la seva capçalera de memòria cau la decideix YouTube. Només es baixa quan el vídeo s'acosta a la pantalla, i el seu efecte sobre l'LCP és nul.
+- **Recursos propis:** revisant les capçaleres s'ha vist que Netlify servia tots els fitxers amb `Cache-Control: public, max-age=0, must-revalidate`, és a dir, que el navegador havia de revalidar-los a cada visita. Lighthouse no els marca perquè la revalidació és explícita, però com que Parcel posa un hash al nom de tots els recursos (`categoria.8881a26e.js`, `hero.cc765b72.avif`…), es poden guardar un any sense risc: si el contingut canvia, canvia el nom. S'ha afegit a `netlify.toml`, i l'HTML, que no té hash, es continua revalidant:
+
+```toml
+[[headers]]
+  for = "/*.avif"   # també *.js, *.css, *.webp, *.jpeg, *.png i *.svg
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+```
+
+#### 5. Arbre de dependències de la xarxa
+
+**Suggeriment.** És una auditoria informativa: mostra la cadena de peticions crítiques (HTML → CSS i HTML → JS, ≈ 640 ms en mòbil) i indica que no hi ha cap origen candidat a `preconnect`.
+
+**Millora.** Amb el CSS en línia, la cadena crítica es redueix a l'HTML: l'única dependència que queda és `index.js`, que és `async` i no bloqueja el pintat. No s'ha afegit cap `preconnect`, perquè els orígens externs (YouTube i OpenStreetMap) només es fan servir després d'una acció o d'un scroll. Obrir-hi connexions a la càrrega inicial competiria amb els recursos crítics.
+
+### 3.4 Resultats abans i després
+
+<!-- TAULA:psi -->
+| URL | Mòbil abans | Mòbil després | Escriptori abans | Escriptori després |
+|---|---:|---:|---:|---:|
+| / | 99 | — | 100 | — |
+| /categoria | 100 | — | 100 | — |
+| /det1 | 98 | — | 100 | — |
+| /det2 | 100 | — | 100 | — |
+| /links | 100 | — | 100 | — |
+<!-- /TAULA:psi -->
+
+Mètriques de mòbil (abans → després):
+
+<!-- TAULA:psi-metriques -->
+| Pàgina (mòbil) | FCP (s) | LCP (s) | Speed Index (s) | TBT (ms) | CLS |
+|---|---:|---:|---:|---:|---:|
+| / | 1,0 → — | 1,6 → — | 2,9 → — | 0 → — | 0,000 → — |
+| /categoria | 0,8 → — | 1,3 → — | 2,7 → — | 0 → — | 0,000 → — |
+| /det1 | 1,0 → — | 1,4 → — | 4,2 → — | 0 → — | 0,000 → — |
+| /det2 | 0,8 → — | 1,7 → — | 1,1 → — | 0 → — | 0,003 → — |
+| /links | 0,8 → — | 1,1 → — | 0,9 → — | 0 → — | 0,003 → — |
+<!-- /TAULA:psi-metriques -->
+
+⟨PENDENT: anàlisi amb les dades de psi-despres.json.⟩
+
+---
+
