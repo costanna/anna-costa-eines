@@ -344,3 +344,55 @@ Mètriques de mòbil (abans → després):
 
 ---
 
+## 4. Preguntes
+
+### 4.1 Quins canvis detectes en les eines per a desenvolupadors en aplicar lazy loading a les imatges? Com afecta la performance?
+
+A la pestanya *Xarxa*, les imatges amb `loading="lazy"` no apareixen a la càrrega inicial. Es demanen més tard, a mesura que es fa scroll, i al *waterfall* surten com a peticions noves, desplaçades a la dreta i iniciades per l'scroll. Baixen el nombre de peticions i els KB transferits fins al `load`. L'esdeveniment `load` també arriba abans, perquè ja no espera aquestes imatges.
+
+Un detall que es veu clarament amb *Regular 3G*: Chrome no espera que la imatge entri a la pantalla, sinó que la demana quan és a una certa distància. Amb xarxes lentes aquesta distància és més gran (fins a 2.500 px), així que a `/categoria` les imatges de la llista es continuen baixant a la càrrega inicial. En connexions ràpides el marge és més petit.
+
+Efecte sobre el rendiment:
+
+- **Menys competència per l'amplada de banda.** La imatge LCP i el CSS es baixen abans, i milloren l'FCP, l'LCP i el Speed Index.
+- **Menys dades** per a l'usuari que no arriba al final de la pàgina, cosa important en mòbil.
+- **Riscos:** fer lazy la imatge LCP la retardaria (per això el hero és `eager` + `fetchpriority="high"`). Sense `width`/`height`, la imatge tampoc reservaria espai i provocaria salts (CLS). A més, la imatge pot no estar encara a punt quan l'usuari fa scroll ràpid.
+
+### 4.2 Què passa en aplicar càrrega asíncrona als scripts? Quins problemes pot haver-hi?
+
+Un `<script src>` normal atura el parser: el navegador deixa de construir el DOM fins que ha baixat i executat el fitxer. Els dos mètodes del mòdul 4 ho eviten d'una manera diferent:
+
+| | Baixada | Execució | Ordre | `DOMContentLoaded` |
+|---|---|---|---|---|
+| `async` | En paral·lel | Tan bon punt arriba (interromp el parser un moment) | No garantit | No l'espera |
+| `defer` | En paral·lel | En acabar el parser | Es respecta l'ordre del document | L'espera |
+
+(`type="module"` és `defer` per defecte, i un script injectat amb JS o un `import()` dinàmic és asíncron.)
+
+A la pràctica, el DOM es construeix abans, l'FCP no depèn del JS i, amb `async`, el `DOMContentLoaded` ja no espera la baixada del script. Problemes possibles:
+
+- **DOM incomplet amb `async`:** si el script s'executa abans que el parser arribi a un element, `querySelector` retorna `null`. Per això `index.js` espera el `DOMContentLoaded` quan cal.
+- **Ordre i dependències:** amb `async`, un script que depèn d'un altre (un plugin i la seva llibreria) pot executar-se primer i fallar. En aquests casos cal `defer` (que respecta l'ordre) o un import explícit. Aquí `mapa.js` importa Leaflet directament, i així l'ordre queda garantit.
+- **Contingut sense millorar durant uns instants:** fins que el JS s'executa, el menú mòbil no respon o el mapa no hi és. Cal que la pàgina funcioni sense JS (el menú és accessible i les targetes són visibles sense la classe `js`).
+- **`document.write`** no funciona en scripts asíncrons, i el codi que depèn de l'esdeveniment `load` o `DOMContentLoaded` es pot perdre si el script arriba tard.
+- **Execució en un moment imprevisible:** amb `async`, una execució llarga pot coincidir amb la interacció de l'usuari i augmentar l'INP/TBT.
+
+### 4.3 Es podria fer càrrega asíncrona d'estils? Quins problemes tindríem?
+
+Sí. El navegador no té un atribut `async` per a `<link rel="stylesheet">`, però hi ha tècniques conegudes:
+
+```html
+<link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<!-- o bé -->
+<link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="styles.css"></noscript>
+```
+
+Problemes:
+
+- **FOUC (*flash of unstyled content*):** el navegador pinta l'HTML sense estils i, quan arriba el CSS, la pàgina canvia de cop. És una mala experiència i genera **CLS**, perquè els blocs canvien de mida i de posició.
+- **LCP pitjor o enganyós:** si el hero depèn del CSS (mida, `clip-path`, superposició), es pinta dues vegades.
+- **Dependència de JS** (`onload`): cal el `<noscript>` com a reserva.
+- **Cal separar el CSS crític:** la solució correcta és posar en línia el CSS necessari per a la primera pantalla i carregar asíncronament la resta. Això duplica regles i complica el manteniment.
+
+A GastroCAT sí que es carrega de manera asíncrona un full d'estils no crític: el `leaflet.css` arriba amb l'import dinàmic de `mapa.js`, només quan el mapa és a prop, i no es nota cap FOUC perquè no afecta la primera pantalla. El CSS principal (9 KB, ≈ 3 KB comprimit) no es carrega de manera asíncrona perquè és pràcticament tot crític. Per treure'l del camí crític s'ha optat per posar-lo en línia (apartat 3.3, millora 1): el primer pintat ja no espera cap petició, i no hi ha FOUC perquè els estils arriben amb el mateix HTML.
