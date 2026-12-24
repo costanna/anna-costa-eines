@@ -299,7 +299,7 @@ També millora la robustesa: sense JS o amb `prefers-reduced-motion`, no s'amaga
 - La miniatura de `i.ytimg.com`.
 
 **Millora.**
-- **Insígnia de Netlify:** s'ha desactivat a *Project configuration → General → Powered by Netlify badge*. No depèn del codi, sinó de la configuració del projecte.
+- **Insígnia de Netlify:** es manté. No forma part del codi del projecte sinó del servei d'allotjament: Netlify l'injecta en servir la pàgina i també decideix la seva capçalera de memòria cau, que no es pot canviar des de `netlify.toml`. Per tant, aquest avís continuarà sortint a PageSpeed i és un límit conegut de la mesura. L'única manera de treure'l seria apagar la insígnia a la configuració del projecte (*Project configuration → General → Powered by Netlify badge*), però és una decisió de l'allotjament, no una optimització de la web. Com que el script pesa 11 KB, el seu efecte sobre la puntuació és petit.
 - **Miniatura de YouTube:** la seva capçalera de memòria cau la decideix YouTube. Només es baixa quan el vídeo s'acosta a la pantalla, i el seu efecte sobre l'LCP és nul.
 - **Recursos propis:** revisant les capçaleres s'ha vist que Netlify servia tots els fitxers amb `Cache-Control: public, max-age=0, must-revalidate`, és a dir, que el navegador havia de revalidar-los a cada visita. Lighthouse no els marca perquè la revalidació és explícita, però com que Parcel posa un hash al nom de tots els recursos (`categoria.8881a26e.js`, `hero.cc765b72.avif`…), es poden guardar un any sense risc: si el contingut canvia, canvia el nom. S'ha afegit a `netlify.toml`, i l'HTML, que no té hash, es continua revalidant:
 
