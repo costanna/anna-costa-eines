@@ -77,7 +77,7 @@ El `DOMContentLoaded` va baixar a uns 0,6 s a totes les pàgines, ja que ara nom
 | `/det1` | 2,23 / 2,03 s (−9 %) | 167 / 142 KB (−15 %) | 11 / 9 | −51 % |
 | `/links` | 1,62 / 1,58 s (−2 %) | 109 / 104 KB (−5 %) | 6 / 4 | −19 % |
 
-Gairebé tota la millora d'aquesta última mesura ve de les imatges. A la portada, el hero ha passat de 277 a 158 KB, perquè ara es baixa la variant de 1440 px i no la de 1920 px. A les galeries de les fitxes es baixa la variant de 240 px: a `/det1` passen de 38 a 17 KB i a `/det2`, de 89 a 25 KB (aquí també hi ha ajudat treure les metadades d'una foto, apartat 3.3). Les quatre imatges del llistat de `/categoria` han passat de 149 a 112 KB.
+Gairebé tota la millora d'aquesta última mesura ve de les imatges, que explico a la millora 2 de l'apartat 3.3. En aquesta mesura es veu en el hero de la portada (de 277 a 158 KB), en les galeries de `/det1` (de 38 a 17 KB) i de `/det2` (de 89 a 25 KB) i en les quatre imatges del llistat de `/categoria` (de 149 a 112 KB).
 
 A totes les pàgines hi ha dues peticions menys. Una és el CSS, que ara va dins de l'HTML. L'altra és el script de la insígnia de Netlify, però aquesta no és una millora meva, sinó una diferència de la manera de mesurar (ho explico a la nota de sota).
 
@@ -205,6 +205,14 @@ La primera anàlisi la vaig fer amb el lazy loading ja publicat. Les puntuacions
 
 ### 3.3 Millores aplicades
 
+| | Auditoria | Què he fet | Resultat | Estat |
+|---|---|---|---|---|
+| 1 | Sol·licituds de bloqueig de la renderització | CSS en línia a cada HTML | Una petició menys abans del primer pintat | Resolta |
+| 2 | Millora la publicació d'imatges | Variants ajustades a cada `srcset`, `sizes` corregit i metadades fora | Hero de 277 a 158 KB; galeria d'escriptori de 26–31 a 8–9 KB per imatge | Resolta; queden 18 KB al hero d'escriptori i la miniatura de YouTube |
+| 3 | Speed Index de `/det1` en mòbil | L'aparició ja no amaga el que es veu en carregar | De 4,2 a 0,9 s | Resolta |
+| 4 | Temps de vida de la memòria cau | Cache d'un any per als fitxers amb hash | Els meus fitxers ja no es revaliden a cada visita | Parcial: la insígnia de Netlify i la miniatura de YouTube no depenen de mi |
+| 5 | Arbre de dependències de la xarxa | Res a part; el CSS en línia ja escurça la cadena | Només hi queda `index.js`, que és `async` | Informativa |
+
 #### 1. Sol·licituds de bloqueig de la renderització
 
 PageSpeed em deia que el full d'estils (`categoria.*.css`, 3 KB comprimit) bloquejava el primer pintat, perquè el navegador no pinta res fins que l'ha baixat, i calculava un estalvi de 300 ms en mòbil.
@@ -222,7 +230,7 @@ Cada HTML creix uns 2,5 KB comprimit (passa d'uns 3,4 KB a 5,3–6,0 KB amb Brot
 
 #### 2. Millora la publicació d'imatges
 
-Diverses imatges es baixaven més grans que la mida a què es mostren. En escriptori, el hero es mostra a 1335 × 890 però es baixava a 1920 px (283 KB), les quatre imatges del llistat de `/categoria` es mostren a 542 px però es baixaven a 800 px, i les de les galeries es mostren a 229 px però es baixaven a 480 px. En mòbil, les galeries i la imatge destacada de `/det2` es baixaven a 800 i 840 px quan en necessitaven uns 660.
+Diverses imatges es baixaven més grans que la mida a què es mostren. En escriptori, el hero es mostra a 1335 × 890 però es baixava a 1920 px (277 KB), les quatre imatges del llistat de `/categoria` es mostren a 542 px però es baixaven a 800 px, i les de les galeries es mostren a 229 px però es baixaven a 480 px. En mòbil, les galeries i la imatge destacada de `/det2` es baixaven a 800 i 840 px quan en necessitaven uns 660.
 
 Ho he solucionat afegint als `srcset` amplades que s'ajusten a la mida real de cada lloc. Les variants les genera Parcel amb sharp en AVIF, WebP i JPEG:
 
@@ -233,7 +241,7 @@ Ho he solucionat afegint als `srcset` amplades que s'ajusten a la mida real de c
           img/calcots-3.jpg?as=avif&width=720 720w, img/calcots-3.jpg?as=avif&width=1280 1280w">
 ```
 
-Amb aquests canvis, el hero en AVIF passa de 276 a 157 KB (un 43 % menys), les imatges del llistat, de 23–41 KB a 17–30 KB, i les de la galeria d'escriptori, de 26–31 KB a 8–9 KB. En mòbil, la destacada de `/det2` passa de 41 a 35 KB. Per als monitors amb més densitat de píxels he mantingut les variants grans.
+Amb aquests canvis, el hero en AVIF passa de 277 a 158 KB (un 43 % menys), les imatges del llistat, de 23–41 KB a 17–30 KB, i les de la galeria d'escriptori, de 26–31 KB a 8–9 KB. En mòbil, la destacada de `/det2` passa de 41 a 35 KB. Per als monitors amb més densitat de píxels he mantingut les variants grans.
 
 Aquí em vaig equivocar i ho vaig descobrir a l'anàlisi final. Al principi el `sizes` de les galeries deia `100vw`, i en mòbil PageSpeed em marcava més estalvi que abans dels canvis: 110 KB a `/det1` i 229 KB a `/det2`. Mirant quina imatge es baixava vaig entendre què passava. El mòbil que simula PageSpeed fa 412 px d'amplada i té una densitat d'1,75, així que el navegador calculava que necessitava 412 × 1,75 = 721 px. La variant de 720 px es quedava curta per un sol píxel i baixava la de 1280! En realitat la galeria no ocupa tota l'amplada, perquè el contenidor té 1 rem de marge a cada costat. Amb `calc(100vw - 2rem)` el càlcul dona 665 px i ja tria la de 720. Ho vaig comprovar amb `currentSrc` emulant el mateix mòbil, i l'estalvi pendent va baixar a 8 i 13 KB.
 
@@ -327,6 +335,8 @@ Encara queden algunes recomanacions, que he decidit no aplicar:
 
 A la web publicada també tornarà a sortir l'avís de memòria cau de la insígnia de Netlify, que en el desplegament de prova no hi era.
 
+Aquests resultats tenen límits. PageSpeed fa una prova de laboratori: simula un mòbil concret amb la xarxa i la CPU alentides, i la puntuació canvia una mica d'una anàlisi a l'altra, per això en faig tres i em quedo amb la mediana. Tampoc no l'he pogut comparar amb dades d'usuaris reals: la web té tan poc trànsit que PageSpeed no mostra cap dada a l'apartat de l'experiència dels usuaris (Chrome UX Report), ni de cada pàgina ni del domini sencer.
+
 La meva conclusió és que, partint de 98–100, la puntuació no mostra gaire la millora real, que es veu molt més en els temps en 3G (apartat 1.3) i en els KB. On PageSpeed m'ha estat més útil és en el detall de les auditories: m'ha fet trobar dos errors meus que amb les mesures de temps no hauria vist, el `sizes` mal calculat i les metadades de la foto. També he après que l'anàlisi de mòbil simula un dispositiu molt concret (412 px amb densitat 1,75), i que val la pena comprovar quina imatge es baixa en aquest perfil i no només a l'escriptori.
 
 ---
@@ -373,4 +383,4 @@ Sí. No existeix l'atribut `async` per a `<link rel="stylesheet">`, però hi ha 
 
 El problema principal és el FOUC (*flash of unstyled content*): el navegador pinta l'HTML sense estils i, quan arriba el CSS, la pàgina canvia de cop. Queda malament i a més genera CLS, perquè els blocs canvien de mida i de lloc. També pot empitjorar l'LCP, perquè si el hero depèn del CSS (mida, `clip-path`, text a sobre) es pinta dues vegades. A més, les dues tècniques depenen del JS (`onload`), i per això cal el `<noscript>`. La manera correcta de fer-ho és posar en línia el CSS de la primera pantalla i carregar la resta de manera asíncrona, però llavors hi ha regles repetides i és més difícil de mantenir.
 
-A GastroCAT sí que hi ha un full d'estils que es carrega de manera asíncrona: el de Leaflet, que arriba amb l'import dinàmic de `mapa.js` només quan el mapa és a prop. No es nota cap FOUC perquè no afecta la primera pantalla. El CSS principal (9 KB, uns 3 KB comprimit) no el carrego de manera asíncrona perquè pràcticament tot és necessari d'entrada. Per treure'l del camí crític he preferit posar-lo en línia (millora 1 de l'apartat 3.3): així el primer pintat no espera cap petició i no hi ha FOUC, perquè els estils arriben amb el mateix HTML.
+A GastroCAT sí que hi ha un full d'estils que es carrega de manera asíncrona: el de Leaflet, que arriba amb l'import dinàmic de `mapa.js` només quan el mapa és a prop. No es nota cap FOUC perquè no afecta la primera pantalla. El CSS principal (9 KB, uns 3 KB comprimit) no el carrego de manera asíncrona perquè pràcticament tot és necessari d'entrada. L'he posat en línia (millora 1 de l'apartat 3.3), així que no bloqueja amb cap petició i tampoc no hi ha FOUC.
